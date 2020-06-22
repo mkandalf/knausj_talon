@@ -147,7 +147,6 @@ def to_wrapper_snippet(snippet: Snippet, variable_name) -> WrapperSnippet:
         snippet.languages,
     )
 
-
 def update_snippets():
     global snippets_map
 

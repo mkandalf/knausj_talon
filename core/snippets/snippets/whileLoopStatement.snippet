@@ -1,6 +1,11 @@
 name: whileLoopStatement
-phrase: while
+phrase: while | each
 insertionScope: statement
+
+$1.wrapperPhrase: while
+$1.wrapperScope: statement
+$0.wrapperPhrase: while block
+$0.wrapperScope: statement
 ---
 
 language: c | cpp | csharp | java | javascript | typescript | javascriptreact | typescriptreact | php | scala | kotlin | r

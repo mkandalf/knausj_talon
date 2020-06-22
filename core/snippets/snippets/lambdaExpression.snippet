@@ -29,10 +29,16 @@ language: r
 function($1){ $0 }
 ---
 
-
 language: cpp
 -
 [$1]($2) {
     $0
 }
+---
+
+language: ruby
+-
+do |$1|
+    $0
+end
 ---

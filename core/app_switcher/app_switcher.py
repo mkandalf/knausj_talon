@@ -26,7 +26,14 @@ mod.list("launch", desc="all launchable applications")
 ctx = Context()
 
 # a list of the current overrides
-overrides = {}
+overrides = {
+    "term": "iTerm2",
+    "terminal": "iTerm2",
+    "chrome": "Chrome",
+    "slack": "Slack",
+    "code": "VSCode",
+    "jet": "IntelliJ",
+}
 
 # apps to exclude from running list
 excludes = set()

@@ -193,7 +193,7 @@ class EditActions:
         actions.user.vscode("workbench.action.zoomReset")
 
 
-@ctx.action_class("win")
+@ctx.action_class
 class WinActions:
     def filename():
         title = actions.win.title()
@@ -202,7 +202,7 @@ class WinActions:
         #    title = ui.active_window().doc
 
         if is_mac:
-            result = title.split(" — ")[0]
+            result = title.split(" — ")[-1]
         else:
             result = title.split(" - ")[0]
 
