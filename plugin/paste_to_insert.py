@@ -20,6 +20,10 @@ class MainActions:
     def insert(text):
         threshold = settings.get("user.paste_to_insert_threshold")
         if 0 <= threshold < len(text):
-            actions.user.paste(text)
+            if text.endswith("\n"):
+                actions.user.paste(text[:-1])
+                actions.key("enter")
+            else:
+                actions.user.paste(text)
             return
         actions.next(text)

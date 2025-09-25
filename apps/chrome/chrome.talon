@@ -12,3 +12,6 @@ tab search <user.text>$:
     sleep(200ms)
     insert("{text}")
     key(down)
+
+dev tools:
+    key(cmd-shift-c)

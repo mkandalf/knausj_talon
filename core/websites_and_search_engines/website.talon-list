@@ -1,5 +1,6 @@
 list: user.website
 -
+
 talon home page: http://talonvoice.com
 talon slack: http://talonvoice.slack.com/messages/help
 talon wiki: https://talon.wiki/
@@ -16,3 +17,10 @@ github: https://github.com/
 gist: https://gist.github.com/
 wikipedia: https://en.wikipedia.org/
 youtube: https://www.youtube.com/
+pulls: https://go/pulls
+app: https://go/app
+bugs: https://go/bugs
+calendar: https://calendar.google.com/
+dev app: http://localhost:3000
+dev admin: http://localhost:3000/admin
+dev nav admin: http://localhost:8000/navadmin

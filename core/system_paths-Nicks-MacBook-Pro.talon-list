@@ -1,0 +1,19 @@
+list: user.system_paths
+-
+
+user: /Users/nickm
+desktop: /Users/nickm/Desktop
+desk: /Users/nickm/Desktop
+documents: /Users/nickm/Documents
+docks: /Users/nickm/Documents
+downloads: /Users/nickm/Downloads
+music: /Users/nickm/Music
+pictures: /Users/nickm/Pictures
+videos: /Users/nickm/Videos
+talon home: /Users/nickm/.talon
+talon recordings: /Users/nickm/.talon/recordings
+talon user: /Users/nickm/.talon/user
+home: /Users/nickm
+core: /Users/nickm/navigate/core
+backend: /Users/nickm/navigate/core/app
+web: /Users/nickm/navigate/core/web_client

@@ -1,5 +1,6 @@
 list: user.vocabulary
 -
+
 N map: nmap
 under documented: under-documented
 nick em: nickm
@@ -17,3 +18,16 @@ Citrix
 VPN
 DNS
 Minecraft
+main
+pyright
+pyrite: pyright
+django
+sequel: sql
+nun: none
+jango: 'django'
+jangos: 'djangos'
+jason: json
+json
+add
+eval
+evals

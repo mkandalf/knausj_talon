@@ -17,8 +17,8 @@ go view [<user.text>]:
     insert(user.text or "")
 
 # editors
-(buf|buffer) (last|prev): user.vscode("workbench.action.openPreviousRecentlyUsedEditorInGroup")
-(buf|buffer) next: user.vscode("workbench.action.openNextRecentlyUsedEditorInGroup")
+(buf | buffer) (last | prev): user.vscode("workbench.action.openPreviousRecentlyUsedEditorInGroup")
+(buf | buffer) next: user.vscode("workbench.action.openNextRecentlyUsedEditorInGroup")
 
 # Sidebar
 bar explore: user.vscode("workbench.view.explorer")
@@ -320,3 +320,6 @@ group (tab | buff) (switch | swap): key(ctrl-tab)
 (tab | buff) (switch | swap): key(ctrl-alt-cmd-tab)
 
 python run: user.vscode("python.execInTerminal")
+
+change last: user.vscode("workbench.action.navigateToLastEditLocation")
+change next: user.vscode("workbench.action.navigateToNextEditLocation")

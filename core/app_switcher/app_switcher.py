@@ -31,7 +31,7 @@ overrides = {
     "terminal": "iTerm2",
     "chrome": "Chrome",
     "slack": "Slack",
-    "code": "VSCode",
+    "code": "Cursor",
     "jet": "IntelliJ",
 }
 

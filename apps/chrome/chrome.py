@@ -13,6 +13,8 @@ os: mac
 app.bundle: com.google.Chrome
 app.bundle: com.google.Chrome.canary
 app.bundle: org.chromium.Chromium
+app.bundle: ai.perplexity.comet
+app.bundle: company.thebrowser.dia
 """
 mod.apps.chrome = """
 os: linux

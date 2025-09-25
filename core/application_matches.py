@@ -26,6 +26,8 @@ os: mac
 and app.bundle: com.apple.Terminal
 os: mac
 and app.name: iTerm2
+os: mac
+and app.name: warp
 """
 
 # linux specific apps

@@ -8,6 +8,7 @@ ctx = Context()
 ctx.matches = r"""
 app: apple_terminal
 app: iterm2
+app: warp
 """
 directories_to_remap = {}
 directories_to_exclude = {}

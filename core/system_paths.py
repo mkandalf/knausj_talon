@@ -66,6 +66,13 @@ def on_ready():
             print(f"{spoken_form}: {path}", file=f)
 
 
+@mod.action_class
+class Actions:
+    def go_system_path(system_path: str):
+        """Go to a system path."""
+        actions.insert('cd "{system_path}"\n')
+
+
 @mod.capture(rule="{user.system_paths}")
 def system_path(m) -> str:
     return m.system_paths

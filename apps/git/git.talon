@@ -52,9 +52,20 @@ git commit highlighted:
 
 # Custom
 git checkout <user.text>:
-  insert("git checkout ")
-  insert(user.formatted_text(user.text, "DASH_SEPARATED"))
+    insert("git checkout ")
+    insert(user.formatted_text(user.text, "DASH_SEPARATED"))
 git new branch: "git checkout -b nickm-"
 git fetch remote <user.text>:
     branch = user.formatted_text(user.text, "DASH_SEPARATED")
     "git fetch origin {branch}:{branch}"
+git checkout last:
+    insert("git checkout -")
+
+git checkout latest:
+    insert("git checkout main && git pull origin main")
+
+git checkout main:
+    insert("git checkout main")
+
+git rebase origin main:
+    insert("git rebase -i origin/main")
